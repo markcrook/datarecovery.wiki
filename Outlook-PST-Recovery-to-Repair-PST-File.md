@@ -1,0 +1,8 @@
+
+There are several reasons such as virus and malware attack, accidental email deletion, hard drive corruption, abrupt system shutdown, sudden termination of Outlook program, PST file header corruption, poor network, etc. which often lead to inaccessibility of Outlook PST file. However, to repair Outlook PST file, Microsoft has provided an inbuilt PST repair utility called ScanPST.exe which helps users to scan and repair PST file if the corruption level is minor.
+
+It has many drawbacks too. Using this utility, you cannot repair severely corrupted PST file. Hence, choosing professionally recommended Outlook Recovery software would be a wise choice. This tool helps users to scan and repair PST file thoroughly. It is designed to fix all kind of Outlook errors including major corruption issues of MS Outlook PST file. The Outlook repair tool is embedded with highly advanced algorithms to deal with Outlook errors efficiently. 
+
+It has three different recovery modes i.e. Standard, Advanced and Deep to perform quick and accurate recovery. It provides a facility to save recovered PST file and its associated data items in a separate PST, EML, DBX, MSG, HTML, etc. as per individual’s preference. It supports ANSI and Unicode characters recovery. It is highly compatible with entire versions of MS Outlook and MS Windows including (Outlook 2016/2013/2010/2007/2003/2002/2000/98 and 97). And (Windows 10, 8.1, 8, 7, Vista, XP, and all lower versions). If you want to analyze the working mechanism of Outlook Recovery software, you can simply download its trial version from its official website. 
+
+To get detailed information about the tool, visit: www.data-recovery-solutions.com/pst-recovery.php 
